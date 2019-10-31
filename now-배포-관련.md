@@ -3,4 +3,4 @@
     - 특별히 터미널에서 `git push origin master` 로 올리면 배포가 잘 안되는 것 같다
 1. vscode 에서 푸시를 하는 경우에는 배포가 잘 되는 거 같음
 1. 깃헙에서 develop 브랜치로 PR을 올리고 머지하면 해당 develop 브랜치만 배포가 되고 기존 `little-jesus.now.sh` 도메인은 기존 master 배포 버젼을 바라보더라
-1. 로컬 develop 을 원격develop 으로 푸시했는데 해당 브랜치가 배포되고, master쪽은 머지하고 푸시했는데 master 브랜치는 배포가 안되었다. 모냐 이거 거지같네;
+1. 로컬 develop 을 원격develop 으로 푸시했는데 해당 브랜치가 배포되고, master쪽은 머지하고 푸시했는데 master 브랜치는 배포가 안되었다. 모냐 이거 거지같네; 일관성이 없어.. 아무래도 now 쪽 버그 같은데 이거는.. 😭 
